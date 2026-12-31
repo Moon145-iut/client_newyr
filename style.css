@@ -1316,4 +1316,4 @@ body.is-low-end .music-pill.is-playing .eq-bars span {
 .pick{display:grid;gap:.6rem;justify-items:start}.pick input{max-width:100%}.pick img{width:130px;border-radius:14px}
 .pick button{color:#e11d48;font-weight:700}
 .bff-photo{margin:0 auto 1.2rem;padding:10px 10px 30px;width:min(250px,100%);background:#fff;border-radius:14px;box-shadow:0 14px 30px #d66c9838;rotate:-3deg}
-.bff-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.bff-photo img{display:block;width:100%;height:auto;border-radius:8px}
