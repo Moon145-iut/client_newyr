@@ -402,7 +402,7 @@
     e.preventDefault();
     fields = Object.fromEntries(new FormData(e.target));
     if (window.DEMO) { share('', 'This preview has no server, so it can’t make a real link. The hosted site will.', 'Almost there 💌'); return; }
-    const base = location.origin + location.pathname;
+    const base = 'https://clientnewyr.vercel.app/';
     $('btn-make').disabled = true;
     try {
       const res = await fetch('/api/gift', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ fields, photo }) });
