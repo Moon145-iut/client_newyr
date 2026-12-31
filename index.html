@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#fff2f7">
+  <title>Happy New Year 2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript>
+    <p style="padding:2rem;text-align:center;font-family:sans-serif;color:#3c2230;background:#fff2f7;">
+      Happy New Year 2027! Please enable JavaScript to open your interactive wish gift.
+    </p>
+  </noscript>
+  <!-- Soft Pastel Cloud Background + Cute Kawaii Decor (Screens 1-3 only) -->
+  <div class="pastel-bg" aria-hidden="true">
+    <div class="cloud c-pink"></div>
+    <div class="cloud c-lavender"></div>
+    <div class="cloud c-peach"></div>
+    <div class="gingham-wash"></div>
+    <div class="paper-dots"></div>
+
+    <!-- Cute Floating Pastel Charms (Pure lightweight SVG, hidden on Finale) -->
+    <div class="kawaii-decor">
+      <svg class="kd kd-cloud-tl" viewBox="0 0 140 68" fill="none">
+        <path d="M24 58 H118 A20 20 0 0 0 112 20 A28 28 0 0 0 64 14 A22 22 0 0 0 28 30 A16 16 0 0 0 24 58Z" fill="#ffffff" fill-opacity="0.82"/>
+        <circle cx="52" cy="36" r="2.2" fill="#e89cb8"/>
+        <circle cx="72" cy="36" r="2.2" fill="#e89cb8"/>
+        <path d="M59 41 Q62 45 65 41" stroke="#e89cb8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="kd kd-cloud-br" viewBox="0 0 150 72" fill="none">
+        <path d="M24 60 H126 A20 20 0 0 0 120 22 A30 30 0 0 0 68 14 A24 24 0 0 0 30 32 A16 16 0 0 0 24 60Z" fill="#ffffff" fill-opacity="0.78"/>
+        <circle cx="62" cy="39" r="2.2" fill="#b79ae8"/>
+        <circle cx="82" cy="39" r="2.2" fill="#b79ae8"/>
+        <path d="M69 44 Q72 47 75 44" stroke="#b79ae8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="kd kd-bow-tr" viewBox="0 0 68 44" fill="none">
+        <path d="M34 22 C24 6, 6 6, 8 22 C10 38, 24 34, 34 22Z" fill="#ffb8d6" fill-opacity="0.78" stroke="#ffffff" stroke-width="2.2"/>
+        <path d="M34 22 C44 6, 62 6, 60 22 C58 38, 44 34, 34 22Z" fill="#ffb8d6" fill-opacity="0.78" stroke="#ffffff" stroke-width="2.2"/>
+        <circle cx="34" cy="22" r="6" fill="#ffd9e9" stroke="#ffffff" stroke-width="2"/>
+      </svg>
+
+      
+
+      <span class="kd kd-sparkle ks1">&#10022;</span>
+      <span class="kd kd-sparkle ks2">&#10022;</span>
+      <span class="kd kd-sparkle ks3">&#10022;</span>
+      <span class="kd kd-sparkle ks4">&#10022;</span>
+      <span class="kd kd-sparkle ks5">&#10022;</span>
+
+      <!-- Soft scalloped cloud lace border along bottom edge -->
+      <svg class="kd-bottom-clouds" viewBox="0 0 1440 90" preserveAspectRatio="none" fill="none">
+        <path d="M0 90 V52 Q60 18 120 50 Q180 12 250 48 Q320 20 390 50 Q460 14 540 48 Q610 18 690 50 Q760 10 840 48 Q910 22 980 50 Q1050 14 1130 48 Q1210 18 1290 48 Q1370 14 1440 46 V90Z" fill="#ffffff" fill-opacity="0.58"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Live Canvas: Drifting Sakura Petals + Pastel Fireworks & Hearts -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Pure 4-Screen Emotional Wish Stage -->
+  <main id="maker" hidden><form id="form"><h1>Make a bestie keepsake</h1><p>One page, then you get a link to send.</p><label><span>Friend’s name <b>*</b></span><input name="to" maxlength="60" placeholder="Rafi ✨" required value=""></label><label><span>Your name <b>*</b></span><input name="from" maxlength="60" placeholder="Moon" required value=""></label><label><span>Postcard headline</span><input name="head" maxlength="60" placeholder="" value="Happy New Year 2027,"></label><label><span>Highlighted second line</span><input name="sub" maxlength="60" placeholder="" value="To My Day-One Bestie"></label><label><span>Postcard welcome note</span><textarea name="note" maxlength="200" placeholder="" rows="3">A tiny pastel corner to celebrate another year of chaos and good vibes.</textarea></label><label><span>Signature line 1</span><input name="sig1" maxlength="60" placeholder="bro, trust me" value=""></label><label><span>Signature line 2</span><input name="sig2" maxlength="60" placeholder="5 more minutes" value=""></label><label><span>Signature line 3</span><input name="sig3" maxlength="60" placeholder="main character energy" value=""></label><label><span>2027 friendship wish <b>*</b></span><textarea name="wish" maxlength="600" placeholder="" required rows="5">Thanks for every inside joke and every bad plan that became a great story. In 2027 I hope you win big, laugh loud and know I’m always hyping you up.</textarea></label><div class="pick"><strong>Photo (optional)</strong><input type="file" id="photo" accept="image/*"><img id="thumb" alt="Your chosen photo" hidden><button type="button" id="btn-unphoto" hidden>Remove photo</button></div>
+<button class="btn btn-pink" id="btn-make">Create my link</button></form></main>
+<main id="share" hidden><div class="box"><h1 id="share-title">Your link is ready 💌</h1><p id="share-note"></p><input id="link" readonly aria-label="Link to send"><button type="button" class="btn btn-pink" id="btn-copy">Copy link</button><button type="button" class="btn btn-ghost" id="btn-send">Share…</button><button type="button" class="btn btn-ghost" id="btn-preview">See what they’ll see</button><button type="button" class="btn btn-ghost" id="btn-again">← Edit</button></div></main>
+<main class="wish-stage" id="wish-stage">
+
+    <!-- Screen 1: Bespoke Handmade Pastel Postcard Cover -->
+    <section id="s1-cover" class="screen is-active" data-index="0" aria-labelledby="cover-heading">
+      <div class="screen-inner postcard-scene">
+        <article class="keepsake-postcard">
+<span class="washi-tape" aria-hidden="true"></span>
+<div class="postmark-group" aria-hidden="true"><span class="postmark-ring"><span>DEC 31</span><strong>2027</strong><span>BFF</span></span><span class="postage-stamp"><span class="stamp-heart">&#10022;</span><small>AIR MAIL</small></span></div>
+<div class="postcard-left"><figure class="bff-photo" id="bff-photo" hidden><img id="photo-img" alt="Photo from your friend"></figure><ul id="stickers"></ul><span class="charm-tag">for bestie ✨</span></div>
+<div class="postcard-divider" aria-hidden="true"></div>
+
+          <div class="postcard-right">
+            <p class="kawaii-pill">
+              <span id="from-name">Moon</span>
+              <span class="pill-heart" aria-hidden="true">&#10022;</span>
+              <span id="to-name">Abc 🥀🤍</span>
+            </p>
+
+            <h1 id="cover-heading" class="hero-title postcard-title">
+              <span id="cover-headline">Happy New Year 2027,</span><br>
+              <span class="berry-grad" id="cover-sub2"></span>
+            </h1>
+
+            <p class="postcard-note" id="cover-subtext">
+              A tiny pastel corner filled with our cutest photos, funniest chats, and one heartfelt wish just for you.
+            </p>
+
+            <div class="postcard-footer">
+              <button type="button" class="btn btn-pink" id="btn-start">
+                <span>Open Your Envelope →</span>
+                </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Screen 3: Emotional Blush-Cream Love Letter -->
+    <section id="s3-letter" class="screen" data-index="2" aria-labelledby="letter-heading" hidden>
+      <div class="screen-inner letter-layout">
+        <div class="screen-head">
+          <p class="kawaii-pill">just for you &#10022;</p>
+          <h2 id="letter-heading" class="section-title">Your 2027 <span class="berry-grad">Wish</span></h2>
+          <p class="body-copy">Tap the envelope to open it.</p>
+        </div>
+
+        <div class="envelope-wrap" id="envelope-wrap">
+          <div class="env-back" aria-hidden="true"></div>
+
+          <article class="env-letter" id="env-letter" aria-hidden="true">
+            <p class="letter-hi" id="letter-hi"></p>
+            <div class="letter-lines" id="letter-lines"></div>
+            <div class="letter-foot">
+              <p class="letter-closing" id="letter-closing">Your hype person,</p>
+              <p class="letter-sign" id="letter-sign">Moon &#10022;</p>
+            </div>
+          </article>
+
+          <div class="env-front" aria-hidden="true">
+            <span class="env-stamp">2027</span>
+            <div class="env-addr">
+              <small>To</small>
+              <strong id="env-to">Hayati 🥀🤍</strong>
+              <small>From <span id="env-from">Moon</span></small>
+            </div>
+          </div>
+
+          <div class="env-flap" aria-hidden="true"></div>
+
+          <button
+            type="button"
+            class="seal-btn"
+            id="btn-seal"
+            aria-expanded="false"
+            aria-controls="env-letter"
+            aria-label="Tap the envelope"
+          >
+            <span class="seal-halo" aria-hidden="true"></span>
+            <span class="seal-coin" aria-hidden="true">&#10022;</span>
+          </button>
+        </div>
+
+        <p class="tap-cue" id="env-cue">Tap the envelope to open &#10022;</p>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-cream" id="btn-back-memories">
+            <span aria-hidden="true">&larr;</span>
+            <span>Postcard</span>
+          </button>
+          <button type="button" class="btn btn-pink" id="btn-to-finale">
+            <span>Launch 2027 Fireworks 🎆</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 4: Soft Pastel-Twilight 2027 Fireworks Finale -->
+    <section id="s4-finale" class="screen screen-finale" data-index="3" aria-labelledby="finale-heading" hidden>
+      <!-- Dreamy Crescent Moon -->
+      <div class="pastel-moon" aria-hidden="true">
+        <svg viewBox="0 0 110 110" width="94" height="94" fill="none">
+          <defs>
+            <radialGradient id="pmHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff7de" stop-opacity="0.6"/>
+              <stop offset="60%" stop-color="#ffd2e6" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#2c1d42" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="55" cy="55" r="52" fill="url(#pmHalo)"/>
+          <path d="M62 22C43.2 22 28 37.2 28 56C28 74.8 43.2 90 62 90C51 85.4 43 71.8 43 56C43 40.2 51 26.6 62 22Z" fill="#fff6d6"/>
+          <path d="M78 33L79.5 37.5L84 39L79.5 40.5L78 45L76.5 40.5L72 39L76.5 37.5L78 33Z" fill="#fff9e8"/>
+        </svg>
+      </div>
+
+      <div class="screen-inner finale-layout">
+        <p class="kawaii-pill pill-night">happy new year wish &#10022;</p>
+
+        <div class="year-big" aria-hidden="true">2027</div>
+
+        <h2 id="finale-heading" class="finale-title">
+          Happy New Year 2027,<br>
+          <span class="pastel-shimmer" id="finale-to">Hayati 🥀🤍</span>
+        </h2>
+
+        <p class="finale-copy" id="finale-msg"></p>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-pink" id="btn-hug">
+            <span aria-hidden="true">&#10022;</span>
+            <span id="hug-text">Send a High-Five 🙌</span>
+            <span class="hug-num" id="hug-num">0</span>
+          </button>
+          <button type="button" class="btn btn-night" id="btn-fireworks">
+            <span aria-hidden="true">&#10022;</span>
+            <span>Light Fireworks</span>
+          </button>
+        </div>
+
+        <button type="button" class="replay-link" id="btn-replay">watch again from start</button>
+        
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="dot-nav" aria-label="Progress"><button type="button" class="dot is-active" data-go="0" aria-label="Postcard"></button><button type="button" class="dot" data-go="1" aria-label="Envelope"></button><button type="button" class="dot" data-go="2" aria-label="Fireworks"></button></nav>
+<div class="tools" id="tools" hidden><button type="button" id="btn-edit">← My link</button></div>
+<button type="button" class="music-pill" id="btn-music" aria-pressed="false" aria-label="Play music">🔇</button>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js" defer></script>
+</body>
+</html>
