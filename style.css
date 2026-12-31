@@ -1317,3 +1317,12 @@ body.is-low-end .music-pill.is-playing .eq-bars span {
 .pick button{color:#e11d48;font-weight:700}
 .bff-photo{margin:0 auto 1.2rem;padding:10px 10px 30px;width:min(250px,100%);background:#fff;border-radius:14px;box-shadow:0 14px 30px #d66c9838;rotate:-3deg}
 .bff-photo img{display:block;width:100%;height:auto;border-radius:8px}
+.chats{position:relative;z-index:6;margin:0 auto .9rem;width:max-content;max-width:90vw;text-align:center}
+.chats summary{list-style:none;cursor:pointer;padding:.5rem 1.1rem;border-radius:99px;background:#fff;border:1.5px solid #ffb3d2;color:#b83b6c;font-weight:700;font-size:.85rem}
+.chats summary::-webkit-details-marker{display:none}
+.chats #stickers{align-items:stretch;gap:.5rem;margin:.6rem 0 0}
+.chats #stickers li{rotate:none;border:0;border-radius:18px 18px 18px 4px;text-align:left;font-size:.95rem}
+.chats:has(ul:empty){display:none}
+.bff-photo{padding-bottom:12px}
+.bff-photo figcaption{margin-top:.6rem;text-align:center;font:600 .9rem var(--font-body)}
+.bff-photo img{aspect-ratio:4/5;height:auto;object-fit:cover}
